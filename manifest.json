@@ -1,0 +1,20 @@
+{
+  "name": "黃牌停車觀察",
+  "short_name": "黃牌停車",
+  "description": "大型重型機車停放機車格政策，全台各縣市最新規定、費率與停放方式。",
+  "lang": "zh-Hant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

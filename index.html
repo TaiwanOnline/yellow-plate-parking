@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="黃牌停車觀察：大型重型機車停放路邊機車格政策，台北、新北、桃園、台中、高雄最新規定與費率。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="黃牌停車">
+<title>黃牌停車觀察</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="appbar" id="appbar">
+    <div class="appbar-inner">
+      <span class="appbar-wordmark">黃牌停車觀察</span>
+      <span class="appbar-date" id="appbarDate">12月1日</span>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-rule thick"></div>
+    <p class="masthead-eyebrow">TAIWAN · 二輪停車政策</p>
+    <h1 class="masthead-title">黃牌停車觀察</h1>
+    <p class="masthead-sub">大型重型機車與機車格共用，全台追蹤</p>
+    <div class="masthead-rule double"></div>
+    <div class="masthead-meta">
+      <span>2026年12月1日 星期二</span>
+      <span class="sep">·</span>
+      <span>資料彙整至 12月1日</span>
+    </div>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <nav class="tabbar" aria-label="主要導覽">
+    <button class="tab is-active" data-tab="home" aria-selected="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-6h-5v6H4z"/></svg>
+      <span>首頁</span>
+    </button>
+    <button class="tab" data-tab="cities" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l6-3v14M9 20V4l8 4v12M17 20v-7l4 2v5"/></svg>
+      <span>各縣市</span>
+    </button>
+    <button class="tab" data-tab="rules" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg>
+      <span>怎麼停</span>
+    </button>
+    <button class="tab" data-tab="sources" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>
+      <span>來源</span>
+    </button>
+  </nav>
+
+  <section class="reader" id="reader" aria-hidden="true" role="dialog" aria-modal="true" aria-label="文章">
+    <div class="reader-bar">
+      <button class="reader-close" id="readerClose" aria-label="關閉文章">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <span class="reader-bar-title">黃牌停車觀察</span>
+    </div>
+    <div class="reader-body" id="readerBody"></div>
+  </section>
+
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
